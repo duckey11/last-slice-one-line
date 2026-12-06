@@ -10,7 +10,7 @@ import os
 
 LINE = (
     "They closed the lid Friday, the fridge light stayed on like a witness, "
-    "and I spent the weekend memorizing the names on the delivery receipt."
+    "and I spent the weekend memorizing the driver's name on the receipt."
 )
 
 
